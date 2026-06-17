@@ -137,7 +137,7 @@ export default async function AnalyticsPage({ params }) {
                       </td>
                       <td className="py-3 px-4 font-mono">{click.ip || 'Unknown'}</td>
                       <td className="py-3 px-4">
-                        India
+                        {click.country || 'Unknown'}
                       </td>
                       <td className="py-3 px-4">{click.device || 'Desktop'}</td>
                       <td className="py-3 px-4">{click.browser || 'Unknown'}</td>

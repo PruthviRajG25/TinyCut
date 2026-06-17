@@ -53,8 +53,8 @@ export default function AnalyticsCharts({ analytics = [] }) {
   const countryData = useMemo(() => {
     const countries = {};
     analytics.forEach((click) => {
-      const name = 'India'||click.country ;
-      const code =  'IND'||click.countryCode ;
+      const name = click.country || 'Unknown';
+      const code = click.countryCode || 'UN';
       if (!countries[name]) {
         countries[name] = { count: 0, code };
       }
